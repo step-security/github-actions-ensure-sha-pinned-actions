@@ -5,8 +5,8 @@
   "action_type": "node",
   "upstream": {
     "repository": "zgosalvez/github-actions-ensure-sha-pinned-actions",
-    "synced_tag": "v5.0.11",
-    "synced_commit": "76ed8a4c86957c2d27d44bab47f172193149d926",
+    "synced_tag": "v5.0.12",
+    "synced_commit": "b1c29001515a670b71d489c8165e7ce1c27fd27a",
     "archived": false
   },
   "build": {
